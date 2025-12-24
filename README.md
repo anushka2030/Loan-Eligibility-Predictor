@@ -6,7 +6,6 @@ This project builds a **machine learning classification system** to predict whet
 
 This is formulated as a **binary classification problem**.
 
----
 
 ## 🗂 Dataset
 - **Source:** Kaggle – Loan Approval Prediction Dataset  
@@ -24,18 +23,13 @@ This is formulated as a **binary classification problem**.
 - CIBIL score  
 - Asset values (bank, residential, commercial, luxury)
 
----
 
 ## 🧠 Machine Learning Pipeline
 
 ### 1. Data Exploration
 - Dataset inspection
-- Data types and missing values analysis
-
-### 2. Data Preprocessing
-- Missing value handling  
-  - Categorical → mode  
-  - Numerical → median  
+- 
+### 2. Data Preprocessing 
 - Encoding categorical features using **Label Encoding**
 - Feature scaling using **StandardScaler**
 
@@ -66,5 +60,4 @@ Models were evaluated using:
 ## 📊 Results
 - Random Forest performed better than Logistic Regression
 - Credit score, income, and asset values were among the most influential features
-- The model generalizes well on unseen test data
 
